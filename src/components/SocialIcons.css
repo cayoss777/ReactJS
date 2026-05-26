@@ -1,0 +1,30 @@
+.social-icons-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.social-icon {
+  color: var(--text);
+  text-decoration: none;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.social-icon:hover {
+  color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.social-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.social-icon:hover .fa-facebook-f { color: #1877f2; }
+.social-icon:hover .fa-twitter { color: #1da1f2; }
+.social-icon:hover .fa-instagram { color: #e4405f; }
+.social-icon:hover .fa-github { color: var(--text-h); }
+.social-icon:hover .fa-linkedin-in { color: #0077b5; }

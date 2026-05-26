@@ -1,0 +1,36 @@
+.contact-section {
+  background: var(--social-bg);
+}
+
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.contact-intro {
+  color: var(--text);
+  font-size: 1.05rem;
+  max-width: 500px;
+}
+
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  padding: 12px 24px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.contact-email:hover {
+  background: var(--accent);
+  color: white;
+}
